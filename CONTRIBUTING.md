@@ -1,7 +1,7 @@
 # Word
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Word-Latest-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Word-Latest-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Word is an intuitive personal productivity and organization tool engineered to structure notes, manage time, and keep daily tasks synchronized.
